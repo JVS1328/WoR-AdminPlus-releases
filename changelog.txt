@@ -1,0 +1,9 @@
+v1.0.0
+
+First release.
+
+- Server Settings: new rows for Conquest ticket multipliers, team-size limit, class restrictions, loaded forward/staging spawns, Picket Patrol round time / countdown / ready threshold / minimum players / admin-started rounds, Drill Camp damage and faction, and weather locks for clouds, fog, rain and wind.
+- Players section: list player SteamIDs, look up a SteamID, and ban or unban by SteamID.
+- Tab menu: "Copy SteamID" on a player.
+
+Client-side only. Built for the current game build; it does nothing on a different build until updated.

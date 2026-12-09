@@ -1,0 +1,7 @@
+AdminPlus adds admin tools straight into the game's own menus. It's client-side: only the admin running it installs it, and other players don't need anything.
+
+In Server Settings it adds rows for settings the game already lets admins change but never exposed: Conquest ticket multipliers, team-size limit, class restrictions, loaded spawns, every Picket Patrol timer and threshold, Drill Camp damage and faction, and weather locks (clouds, fog, rain, wind).
+
+It also adds a players section: see any player's SteamID, look one up, and ban or unban by SteamID. Clicking a player in the tab menu gains a "Copy SteamID" option.
+
+Install it like any mod through the Mod Manager, or drop dinput8.dll into War of Rights\bin\win_x64. Built for the current game build; after a game update it does nothing until it's updated to match.
