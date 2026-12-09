@@ -1,4 +1,6 @@
-AdminPlus adds admin tools straight into the game's own menus. It's client-side: only the admin running it installs it, and other players don't need anything.
+https://www.nexusmods.com/warofrights/mods/15
+
+AdminPlus adds admin tools straight into the game's own menus.
 
 In Server Settings it adds rows for settings the game already lets admins change but never exposed: Conquest ticket multipliers, team-size limit, class restrictions, loaded spawns, every Picket Patrol timer and threshold, Drill Camp damage and faction, and weather locks (clouds, fog, rain, wind).
 
