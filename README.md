@@ -22,5 +22,6 @@ installs, enables, disables and updates it like any mod. It is client-only and c
 2. Write this version's notes in `changelog.txt`.
 3. `.\release.ps1 1.0.1 -DryRun` to check, then `.\release.ps1 1.0.1` to publish.
 
-`gamebuild.txt` records the Steam build AdminPlus was built against; the manager warns players whose game is a
-different build, since the mod patches exact code and does nothing on a build it wasn't made for.
+`gamebuild.txt` records the Steam build AdminPlus was last checked against; the manager warns players whose game is a
+different build. AdminPlus finds the game code it patches by pattern at startup, so it usually keeps working after an
+update; on a build where a pattern no longer matches it does nothing until updated.

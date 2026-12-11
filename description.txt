@@ -6,4 +6,4 @@ In Server Settings it adds rows for settings the game already lets admins change
 
 It also adds a players section: see any player's SteamID, look one up, and ban or unban by SteamID. Clicking a player in the tab menu gains a "Copy SteamID" option.
 
-Install it like any mod through the Mod Manager, or drop dinput8.dll into War of Rights\bin\win_x64. Built for the current game build; after a game update it does nothing until it's updated to match.
+Install it like any mod through the Mod Manager, or drop dinput8.dll into War of Rights\bin\win_x64. It finds what it needs in the game each time the game starts, so most game updates don't break it; if one does, it turns itself off until it's updated.

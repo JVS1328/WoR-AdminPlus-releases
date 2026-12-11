@@ -1,9 +1,5 @@
-v1.0.0
+v1.1.0
 
-First release.
-
-- Server Settings: new rows for Conquest ticket multipliers, team-size limit, class restrictions, loaded forward/staging spawns, Picket Patrol round time / countdown / ready threshold / minimum players / admin-started rounds, Drill Camp damage and faction, and weather locks for clouds, fog, rain and wind.
-- Players section: list player SteamIDs, look up a SteamID, and ban or unban by SteamID.
-- Tab menu: "Copy SteamID" on a player.
-
-Client-side only. Built for the current game build; it does nothing on a different build until updated.
+- Works with the December 11 game update.
+- Game updates no longer break it by default: AdminPlus now finds what it needs in the game when it starts, so an update that only moves the game's code keeps working with no new AdminPlus. If an update changes the parts it uses, it still turns itself off and the game runs normally until AdminPlus is updated.
+- Look up, Ban and Unban use the game's new text dialog (the game replaced it in this update).
