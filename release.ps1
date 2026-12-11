@@ -29,9 +29,10 @@ if (-not $notes -or $notes -match 'WRITE WHAT CHANGED') { throw "Write this vers
 Write-Host "AdminPlus $Tag  |  dinput8.dll $([math]::Round($size/1KB)) KB  |  game build $build"
 if ($DryRun) { Write-Host 'Dry run: nothing uploaded.'; return }
 
-"version $Tag`ndinput8.dll $size $hash $Tag" | Set-Content manifest.txt -Encoding utf8 -NoNewline
-Add-Content manifest.txt "`n" -NoNewline
-$build | Set-Content gamebuild.txt -Encoding utf8
+# No BOM: the manager reads the first line as "version <tag>" and Windows PowerShell's utf8 adds one.
+$utf8 = New-Object System.Text.UTF8Encoding $false
+[IO.File]::WriteAllText((Join-Path $PSScriptRoot 'manifest.txt'), "version $Tag`ndinput8.dll $size $hash $Tag`n", $utf8)
+[IO.File]::WriteAllText((Join-Path $PSScriptRoot 'gamebuild.txt'), "$build`n", $utf8)
 
 $ErrorActionPreference = 'Continue' # native stderr would trip Stop in Windows PowerShell; check $LASTEXITCODE
 gh release view $Tag --repo $Repo *> $null
