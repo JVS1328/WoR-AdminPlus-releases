@@ -6,6 +6,6 @@ In Server Settings it adds rows for settings the game already lets admins change
 
 It adds a map change row listing every map your game has, including Map Editor and modded maps, with each mode it supports.
 
-It also adds a players section: see any player's SteamID, look one up, and ban or unban by SteamID. Clicking a player in the tab menu gains a "Copy SteamID" option.
+It also adds a players section: see any player's SteamID, look one up, and ban or unban by SteamID. You can also cut down the constant team kill messages admins get: show fewer of them, only one team's, or none. Clicking a player in the tab menu gains a "Copy SteamID" option.
 
 Install it like any mod through the Mod Manager, or drop dinput8.dll into War of Rights\bin\win_x64. It finds what it needs in the game each time the game starts, so most game updates don't break it; if one does, it turns itself off until it's updated.

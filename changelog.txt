@@ -1,4 +1,5 @@
-v1.2.0
+v1.2.1
 
-- New "Change map now" row in Server Settings: every map your game has (stock, Map Editor and modded maps) with each mode it supports. Pick one, check the map and mode in the box, then Change map. For a map only the server has, choose "Type a map and mode".
-- The Look up, Ban and Unban boxes now accept the text they open with, without retyping it.
+- New "Team kill messages" row in Server Settings: choose how often you see "X was teamkilled by: Y" for other players' team kills (all, at most one every 10 seconds, 30 seconds or minute, or none).
+- New "Team kill messages for" row: both teams, USA only or CSA only, by the victim's team.
+- Your own "You teamkilled" and "You were teamkilled by" messages always show. Both choices are remembered between games.
