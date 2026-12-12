@@ -1,5 +1,4 @@
-v1.1.0
+v1.2.0
 
-- Works with the December 11 game update.
-- Game updates no longer break it by default: AdminPlus now finds what it needs in the game when it starts, so an update that only moves the game's code keeps working with no new AdminPlus. If an update changes the parts it uses, it still turns itself off and the game runs normally until AdminPlus is updated.
-- Look up, Ban and Unban use the game's new text dialog (the game replaced it in this update).
+- New "Change map now" row in Server Settings: every map your game has (stock, Map Editor and modded maps) with each mode it supports. Pick one, check the map and mode in the box, then Change map. For a map only the server has, choose "Type a map and mode".
+- The Look up, Ban and Unban boxes now accept the text they open with, without retyping it.
