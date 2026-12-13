@@ -8,4 +8,4 @@ It adds a map change row listing every map your game has, including Map Editor a
 
 It also adds a players section: see any player's SteamID, look one up, and ban or unban by SteamID. You can also cut down the constant team kill messages admins get: show fewer of them, only one team's, or none. Clicking a player in the tab menu gains a "Copy SteamID" option.
 
-Install it like any mod through the Mod Manager, or drop dinput8.dll into War of Rights\bin\win_x64. It finds what it needs in the game each time the game starts, so most game updates don't break it; if one does, it turns itself off until it's updated.
+Install it like any mod through the Mod Manager, or extract the zip into your War of Rights folder: it puts AdminPlus.dll in bin\win_x64\mods, with the WoR Mod Loader (winmm.dll) that loads it. It finds what it needs in the game each time the game starts, so most game updates don't break it; if one does, it turns itself off until it's updated.

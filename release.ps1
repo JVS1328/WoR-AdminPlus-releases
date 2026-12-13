@@ -9,7 +9,7 @@ $ErrorActionPreference = 'Stop'
 Set-Location $PSScriptRoot
 
 $Repo = 'JVS1328/WoR-AdminPlus-releases'
-$Dll  = Join-Path $PSScriptRoot '..\WoR-AdminPlus\bin\dinput8.dll'
+$Dll  = Join-Path $PSScriptRoot '..\WoR-AdminPlus\bin\AdminPlus.dll'
 $changelog = Join-Path $PSScriptRoot 'changelog.txt'
 
 if ($Version -notmatch '^\d+\.\d+\.\d+$') { throw "Version must look like 1.0.1 (got '$Version')." }
@@ -21,17 +21,18 @@ $manifest = Join-Path $PSScriptRoot '..\..\..\..\appmanifest_424030.acf'
 $build = [regex]::Match((Get-Content $manifest -Raw), '"buildid"\s+"(\d+)"').Groups[1].Value
 if (-not $build) { throw "Couldn't read the game build id from $manifest." }
 
+$name = Split-Path $Dll -Leaf  # the file the manager installs into bin\win_x64\mods
 $size = (Get-Item $Dll).Length
 $hash = (Get-FileHash $Dll -Algorithm SHA256).Hash.ToLower()
 $notes = Get-Content $changelog -Raw -ErrorAction SilentlyContinue
 if (-not $notes -or $notes -match 'WRITE WHAT CHANGED') { throw "Write this version's changes in changelog.txt first." }
 
-Write-Host "AdminPlus $Tag  |  dinput8.dll $([math]::Round($size/1KB)) KB  |  game build $build"
+Write-Host "AdminPlus $Tag  |  $name $([math]::Round($size/1KB)) KB  |  game build $build"
 if ($DryRun) { Write-Host 'Dry run: nothing uploaded.'; return }
 
 # No BOM: the manager reads the first line as "version <tag>" and Windows PowerShell's utf8 adds one.
 $utf8 = New-Object System.Text.UTF8Encoding $false
-[IO.File]::WriteAllText((Join-Path $PSScriptRoot 'manifest.txt'), "version $Tag`ndinput8.dll $size $hash $Tag`n", $utf8)
+[IO.File]::WriteAllText((Join-Path $PSScriptRoot 'manifest.txt'), "version $Tag`n$name $size $hash $Tag`n", $utf8)
 [IO.File]::WriteAllText((Join-Path $PSScriptRoot 'gamebuild.txt'), "$build`n", $utf8)
 
 $ErrorActionPreference = 'Continue' # native stderr would trip Stop in Windows PowerShell; check $LASTEXITCODE
