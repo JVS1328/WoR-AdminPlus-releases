@@ -1,5 +1,4 @@
-v1.2.1
+v1.3.0
 
-- New "Team kill messages" row in Server Settings: choose how often you see "X was teamkilled by: Y" for other players' team kills (all, at most one every 10 seconds, 30 seconds or minute, or none).
-- New "Team kill messages for" row: both teams, USA only or CSA only, by the victim's team.
-- Your own "You teamkilled" and "You were teamkilled by" messages always show. Both choices are remembered between games.
+- AdminPlus now loads through the WoR Mod Loader: it's AdminPlus.dll in bin\win_x64\mods instead of dinput8.dll, so it sits alongside any number of other DLL mods. Mod Manager 1.8.0 moves it over on this update with nothing to do on your part.
+- Installing by hand: extract the zip into your War of Rights folder. It brings the loader (bin\win_x64\winmm.dll) with it. If you installed an older AdminPlus by hand, delete bin\win_x64\dinput8.dll.
