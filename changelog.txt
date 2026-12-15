@@ -1,4 +1,3 @@
-v1.3.0
+v1.4.0
 
-- AdminPlus now loads through the WoR Mod Loader: it's AdminPlus.dll in bin\win_x64\mods instead of dinput8.dll, so it sits alongside any number of other DLL mods. Mod Manager 1.8.0 moves it over on this update with nothing to do on your part.
-- Installing by hand: extract the zip into your War of Rights folder. It brings the loader (bin\win_x64\winmm.dll) with it. If you installed an older AdminPlus by hand, delete bin\win_x64\dinput8.dll.
+- New: Options > Gameplay > Load map locally (on the main menu too). Pick any map and mode, including Map Editor and modded maps, and it loads on your own PC with no server, so you can look around it as a spectator while the round runs. You can't spawn in: the game only has the code for that on its servers.

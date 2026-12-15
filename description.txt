@@ -6,6 +6,8 @@ In Server Settings it adds rows for settings the game already lets admins change
 
 It adds a map change row listing every map your game has, including Map Editor and modded maps, with each mode it supports.
 
+In Options > Gameplay (on the main menu too) it adds Load map locally: pick any map and mode, including Map Editor and modded maps, and it loads on your own PC with no server. You look around it as a spectator while the round runs, which is handy for checking a map you made. You can't spawn in: the game only has the code for that on its servers.
+
 It also adds a players section: see any player's SteamID, look one up, and ban or unban by SteamID. You can also cut down the constant team kill messages admins get: show fewer of them, only one team's, or none. Clicking a player in the tab menu gains a "Copy SteamID" option.
 
 Install it like any mod through the Mod Manager, or extract the zip into your War of Rights folder: it puts AdminPlus.dll in bin\win_x64\mods, with the WoR Mod Loader (winmm.dll) that loads it. It finds what it needs in the game each time the game starts, so most game updates don't break it; if one does, it turns itself off until it's updated.
